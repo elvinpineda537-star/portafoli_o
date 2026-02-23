@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>// 3LVIN_DEV :: PORTFOLIO</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- SCANLINES OVERLAY -->
+<div class="scanlines"></div>
+<div class="noise"></div>
+
+<!-- MATRIX RAIN CANVAS -->
+<canvas id="matrix"></canvas>
+
+<!-- BOOT SCREEN -->
+<div id="boot-screen">
+  <div id="boot-log"></div>
+</div>
+
+<!-- MAIN CONTENT -->
+<main id="main" class="hidden">
+
+  <!-- NAV -->
+  <nav>
+    <span class="nav-logo">&#62;_ ElvCoder</span>
+    <ul>
+      <li><a href="#about" data-text="[ABOUT]">[ACERCA DE MI]</a></li>
+      <li><a href="#skills" data-text="[SKILLS]">[HABILIDADES]</a></li>
+      <li><a href="#projects" data-text="[PROJECTS]">[PROJECTOS]</a></li>
+      <li><a href="#contact" data-text="[CONTACT]">[CONTACTO]</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="status-bar">
+        <span class="dot green"></span> SYSTEM ONLINE
+        <span class="sep">|</span>
+        <span class="dot yellow"></span> STEALTH MODE: ACTIVE
+        <span class="sep">|</span>
+        <span id="clock"></span>
+      </div>
+
+      <h1 class="glitch" data-text="JOHN_DOE.EXE">ELVIN.EXE</h1>
+      <div class="tagline">
+        <span id="typed-tagline"></span><span class="cursor-blink">█</span>
+      </div>
+
+      <div class="hero-terminal">
+        <div class="term-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="term-title">root@localhost:~$</span>
+        </div>
+        <div class="term-body" id="hero-term"></div>
+      </div>
+
+      <div class="hero-cta">
+        <a href="#projects" class="btn-hack">Ver proyectos</a>
+        <a href="#contact" class="btn-hack outline">Contactar</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-label">&#62;_ cat about.txt</div>
+    <div class="about-grid">
+      <div class="about-left">
+        <div class="avatar-box">
+          <div class="avatar-inner">
+            <div class="ascii-art">
+ ██████╗ ███████╗██╗   ██╗
+ ██╔══██╗██╔════╝██║   ██║
+ ██║  ██║█████╗  ██║   ██║
+ ██║  ██║██╔══╝  ╚██╗ ██╔╝
+ ██████╔╝███████╗ ╚████╔╝
+ ╚═════╝ ╚══════╝  ╚═══╝</div>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat"><span class="label">NOMBRE:</span><span class="val">Elvin Pineda</span></div>
+          <div class="stat"><span class="label">ROL:</span><span class="val">Full-Stack Dev</span></div>
+          <div class="stat"><span class="label">STATUS:</span><span class="val green-text">DISPONIBLE</span></div>
+          <div class="stat"><span class="label">LOC:</span><span class="val">El Salvador, SV</span></div>
+          <div class="stat"><span class="label">NIVEL:</span><span class="val">Lvl 99 Coder</span></div>
+        </div>
+      </div>
+      <div class="about-right">
+        <p class="about-text">
+          <span class="prompt">&#62;_</span> Desarrollador apasionado por construir sistemas robustos, interfaces y soluciones que escalan. Vivo en la intersección entre
+          el código limpio y la creatividad sin límites.
+        </p>
+        <p class="about-text">
+          <span class="prompt">&#62;_</span>Aprendo nuevas
+          tecnologías, contribuyo a open source y busco siempre el siguiente nivel.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-label">&#62;_ ls -la skills/</div>
+    <div class="skills-grid">
+
+      <div class="skill-category">
+        <div class="sk-header">// FRONTEND</div>
+        <div class="skill-item"><span>HTML/CSS</span><div class="bar-wrap"><div class="bar" style="--w:90%"></div></div><span class="pct">90%</span></div>
+        <div class="skill-item"><span>JavaScript</span><div class="bar-wrap"><div class="bar" style="--w:80%"></div></div><span class="pct">80%</span></div>
+        <div class="skill-item"><span>React</span><div class="bar-wrap"><div class="bar" style="--w:70%"></div></div><span class="pct">70%</span></div>
+      </div>
+
+      <div class="skill-category">
+        <div class="sk-header">// BACKEND</div>
+        <div class="skill-item"><span>Python</span><div class="bar-wrap"><div class="bar" style="--w:85%"></div></div><span class="pct">85%</span></div>
+        <div class="skill-item"><span>Node.js</span><div class="bar-wrap"><div class="bar" style="--w:65%"></div></div><span class="pct">65%</span></div>
+        <div class="skill-item"><span>SQL</span><div class="bar-wrap"><div class="bar" style="--w:75%"></div></div><span class="pct">75%</span></div>
+      </div>
+
+      <div class="skill-category">
+        <div class="sk-header">// TOOLS</div>
+        <div class="skill-item"><span>Git</span><div class="bar-wrap"><div class="bar" style="--w:88%"></div></div><span class="pct">88%</span></div>
+        <div class="skill-item"><span>Docker</span><div class="bar-wrap"><div class="bar" style="--w:60%"></div></div><span class="pct">60%</span></div>
+        <div class="skill-item"><span>Linux</span><div class="bar-wrap"><div class="bar" style="--w:82%"></div></div><span class="pct">82%</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-label">&#62;_ find ./projects -type f -name "*.sh"</div>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="proj-top">
+          <span class="proj-id">PRJ_001</span>
+          <span class="proj-tag">Python</span>
+        </div>
+        <h3>KeyLogger Educativo</h3>
+        <p>Herramienta de monitoreo para fines educativos. Demuestra conceptos de seguridad y logging en sistemas operativos.</p>
+        <div class="proj-meta">
+          <span>&#9679; Python</span><span>&#9679; OS</span><span>&#9679; Security</span>
+        </div>
+        <div class="proj-links">
+          <a href="#">[SOURCE]</a>
+          <a href="#">[DEMO]</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="proj-top">
+          <span class="proj-id">PRJ_002</span>
+          <span class="proj-tag">Web</span>
+        </div>
+        <h3>Terminal Portfolio</h3>
+        <p>Portfolio interactivo con estética hacker. Interfaz de terminal completa, comandos reales y efectos visuales auténticos.</p>
+        <div class="proj-meta">
+          <span>&#9679; HTML</span><span>&#9679; CSS</span><span>&#9679; JS</span>
+        </div>
+        <div class="proj-links">
+          <a href="#">[SOURCE]</a>
+          <a href="#">[LIVE]</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="proj-top">
+          <span class="proj-id">PRJ_003</span>
+          <span class="proj-tag">Fullstack</span>
+        </div>
+        <h3>Network Scanner</h3>
+        <p>Escáner de red para auditorías internas. Detecta dispositivos conectados, puertos abiertos y vulnerabilidades comunes.</p>
+        <div class="proj-meta">
+          <span>&#9679; Python</span><span>&#9679; Nmap</span><span>&#9679; Flask</span>
+        </div>
+        <div class="proj-links">
+          <a href="#">[SOURCE]</a>
+          <a href="#">[DOCS]</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="proj-top">
+          <span class="proj-id">PRJ_004</span>
+          <span class="proj-tag">Mobile</span>
+        </div>
+        <h3>Cipher Messenger</h3>
+        <p>App de mensajería con cifrado end-to-end. Implementación de AES-256 y autenticación por tokens seguros.</p>
+        <div class="proj-meta">
+          <span>&#9679; React Native</span><span>&#9679; AES</span><span>&#9679; Node</span>
+        </div>
+        <div class="proj-links">
+          <a href="#">[SOURCE]</a>
+          <a href="#">[APK]</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-label">&#62;_ ssh contact@johndoe.dev</div>
+    <div class="contact-wrap">
+      <div class="contact-left">
+        <p class="contact-intro">¿Tienes un proyecto interesante?<br/>Establece una conexión segura.</p>
+        <div class="contact-links">
+          <a href="mailto:johndoe@dev.com" class="contact-link">
+            <span class="cl-icon">[MAIL]</span>
+            <span>elvinpineda537@gmail.com</span>
+          </a>
+          <a href="https://github.com" class="contact-link" target="_blank">
+            <span class="cl-icon">[GIT]</span>
+            <span>github.com/</span>
+          </a>
+          <a href="https://linkedin.com" class="contact-link" target="_blank">
+            <span class="cl-icon">[NET]</span>
+            <span>linkedin.com/in/</span>
+          </a>
+        </div>
+      </div>
+      <div class="contact-right">
+        <div class="contact-terminal">
+          <div class="term-header">
+            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+            <span class="term-title">send_message.sh</span>
+          </div>
+          <div class="term-form">
+            <div class="form-row">
+              <label>&#62;_ NOMBRE:</label>
+              <input type="text" placeholder="tu_nombre" />
+            </div>
+            <div class="form-row">
+              <label>&#62;_ EMAIL:</label>
+              <input type="email" placeholder="tu@email.com" />
+            </div>
+            <div class="form-row">
+              <label>&#62;_ MENSAJE:</label>
+              <textarea placeholder="Escribe tu mensaje aquí..." rows="4"></textarea>
+            </div>
+            <button class="btn-send" onclick="sendMsg()">[ENVIAR_TRANSMISIÓN]</button>
+            <div id="send-confirm" class="send-ok hidden">&#62;_ Mensaje enviado. Conexión terminada.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>// EOF :: ELVIN.EXE :: <span id="year"></span></span>
+    <span>ENCRYPTED WITH ❤️ AND CAFFEINE</span>
+  </footer>
+
+</main>
+
+<script>
+// ─── MATRIX RAIN ───────────────────────────────────────────────
+const canvas = document.getElementById('matrix');
+const ctx = canvas.getContext('2d');
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+const cols = Math.floor(canvas.width / 16);
+const drops = Array(cols).fill(1);
+const chars = 'アイウエオカキクケコサシスセソタチツテトナニヌネノ01アイウエオ0110';
+function drawMatrix() {
+  ctx.fillStyle = 'rgba(0,0,0,0.04)';
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.fillStyle = '#00ff41';
+  ctx.font = '14px Share Tech Mono';
+  drops.forEach((y, i) => {
+    const char = chars[Math.floor(Math.random() * chars.length)];
+    ctx.fillStyle = i % 5 === 0 ? '#afffb0' : '#00ff41';
+    ctx.fillText(char, i * 16, y * 16);
+    if (y * 16 > canvas.height && Math.random() > 0.975) drops[i] = 0;
+    drops[i]++;
+  });
+}
+setInterval(drawMatrix, 50);
+window.addEventListener('resize', () => {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+});
+
+// ─── BOOT SEQUENCE ─────────────────────────────────────────────
+const bootLines = [
+  'BIOS v2.41 ... OK',
+  'Cargando kernel 6.6.0...',
+  'Iniciando módulos de seguridad ... [OK]',
+  'Montando sistemas de archivos ... [OK]',
+  'Estableciendo conexión cifrada ... [OK]',
+  'Verificando identidad ... ACCESO CONCEDIDO',
+  'Cargando portfolio ... ██████████ 100%',
+  '',
+  'Bienvenido, operador.',
+];
+let bi = 0;
+const bootLog = document.getElementById('boot-log');
+function bootNext() {
+  if (bi < bootLines.length) {
+    const el = document.createElement('div');
+    el.textContent = bootLines[bi];
+    el.className = 'boot-line';
+    if (bootLines[bi].includes('CONCEDIDO')) el.style.color = '#ffffff';
+    bootLog.appendChild(el);
+    bi++;
+    setTimeout(bootNext, bi === bootLines.length ? 600 : 200 + Math.random() * 150);
+  } else {
+    document.getElementById('boot-screen').style.animation = 'fadeOut 0.6s forwards';
+    setTimeout(() => {
+      document.getElementById('boot-screen').style.display = 'none';
+      document.getElementById('main').classList.remove('hidden');
+      startHeroTerm();
+    }, 600);
+  }
+}
+bootNext();
+
+// ─── CLOCK ─────────────────────────────────────────────────────
+function updateClock() {
+  const now = new Date();
+  document.getElementById('clock').textContent =
+    now.toTimeString().slice(0,8) + ' UTC';
+}
+setInterval(updateClock, 1000);
+updateClock();
+
+// ─── TYPED TAGLINE ─────────────────────────────────────────────
+const taglines = [
+  'Full-Stack Developer',
+  'Security Enthusiast',
+  'Open Source Contributor',
+  'Problem Solver',
+];
+let ti = 0, ci = 0, deleting = false;
+const typedEl = document.getElementById('typed-tagline');
+function typeLoop() {
+  const cur = taglines[ti];
+  if (!deleting) {
+    typedEl.textContent = cur.slice(0, ++ci);
+    if (ci === cur.length) { deleting = true; setTimeout(typeLoop, 1800); return; }
+  } else {
+    typedEl.textContent = cur.slice(0, --ci);
+    if (ci === 0) { deleting = false; ti = (ti + 1) % taglines.length; }
+  }
+  setTimeout(typeLoop, deleting ? 60 : 90);
+}
+
+// ─── HERO TERMINAL ─────────────────────────────────────────────
+const heroTermLines = [
+  { text: 'whoami', delay: 0, type: 'cmd' },
+  { text: 'john_doe — developer, hacker, builder', delay: 400, type: 'out' },
+  { text: 'cat motivacion.txt', delay: 900, type: 'cmd' },
+  { text: '"El código es el lenguaje más poderoso del mundo."', delay: 1300, type: 'out green' },
+  { text: 'ls ./tecnologias', delay: 1800, type: 'cmd' },
+  { text: 'Python  JavaScript  HTML/CSS  React  Node  Linux  Docker', delay: 2200, type: 'out' },
+];
+function startHeroTerm() {
+  typeLoop();
+  const term = document.getElementById('hero-term');
+  heroTermLines.forEach(({ text, delay, type }) => {
+    setTimeout(() => {
+      const line = document.createElement('div');
+      line.className = 'term-line ' + type;
+      if (type === 'cmd') {
+        line.innerHTML = '<span class="prompt-sym">root@portfolio:~$</span> ' + text;
+      } else {
+        line.textContent = text;
+      }
+      term.appendChild(line);
+      term.scrollTop = term.scrollHeight;
+    }, delay + 500);
+  });
+}
+
+// ─── UPTIME ────────────────────────────────────────────────────
+const start = Date.now();
+setInterval(() => {
+  const s = Math.floor((Date.now() - start) / 1000);
+  const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+  document.getElementById('uptime').textContent =
+    `${h}h ${m}m ${sec}s`;
+}, 1000);
+
+// ─── BARS ANIMATION ────────────────────────────────────────────
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.querySelectorAll('.bar').forEach(b => b.classList.add('animate'));
+    }
+  });
+}, { threshold: 0.3 });
+document.querySelectorAll('.skills-grid').forEach(el => observer.observe(el));
+
+// ─── CONTACT FORM ──────────────────────────────────────────────
+function sendMsg() {
+  const confirm = document.getElementById('send-confirm');
+  confirm.classList.remove('hidden');
+  setTimeout(() => confirm.classList.add('hidden'), 4000);
+}
+
+// ─── YEAR ──────────────────────────────────────────────────────
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// ─── GLITCH RANDOM ─────────────────────────────────────────────
+setInterval(() => {
+  const g = document.querySelector('.glitch');
+  if (!g) return;
+  g.classList.add('glitch-active');
+  setTimeout(() => g.classList.remove('glitch-active'), 200);
+}, 3000);
+</script>
+</body>
+</html>
